@@ -1,0 +1,29 @@
+---
+name: run
+description: Run an explicitly selected complete saved eval through built-in or MCP tools, or an installed compatible CLI, using the user's selected run-approval choice. Use when asked to execute or rerun an eval. Reports actual result files, observed outcomes, and incomplete evidence. Use create for new evals, review for critique, and improve for revisions.
+argument-hint: Identify the existing eval to select in the host
+user-invocable: false
+disable-model-invocation: false
+---
+
+# Run an existing eval
+
+Use plain English without em dashes, filler, vague claims, or unnecessary jargon. Report proposed, saved, and executed work separately. Executing an eval can invoke models, run tools, and consume AI credits. Calling this skill is not execution approval.
+
+- CLI and GitHub Copilot App: prefer `run_eval` for `copilotEvals_runEval`, and use `eval_status`, `stop_eval`, and `configure_eval_runner`.
+- VS Code: use `copilotEvals_runEval` (`#runEval`), passing the user's eval name as `target` or `{}` for project-scoped selection.
+- MCP: use `evals_inventory`, `evals_run`, `evals_status`, `evals_cancel`, and `evals_read_saved_run`.
+- Without a host run tool: follow [installed CLI and host run details](references/installed-cli.md).
+
+## Workflow
+
+1. **Confirm execution intent:** Make sure the user asked to run a complete saved eval unchanged (use a concise `ask_user` prompt if target or intent is ambiguous). Keep authoring and optimization out of Run.
+2. **Prepare and present the run summary:** Lead with the host's **run summary** (eval count, host's prepared case/trial bounds, known vs unresolved models, uncapped spend, and no OS/network sandbox), keeping exact commands and technical disclosure in Details. Read [installed CLI and host run details](references/installed-cli.md) for runner setup, historical cost caveats, MCP runs, and the installed-CLI flow.
+3. **Respect the user's approval choice and cancellation:** Every run-approval prompt offers **Allow once**, **Allow for session**, and **Always run evals**. Allow once applies only to that run. Allow for session suppresses run-approval prompts process-wide until reset or restart; Always run evals suppresses them until reset. Do not trigger a new approval prompt because the workspace, runner, account, trust, tools, content, or run size changed. Separate trust and prepared-run integrity checks may still fail an invalid run without changing the saved choice. Cancellation is normal; never answer approvals for the user, retry automatically, switch models or credentials, install runtimes, or remove recovery files.
+4. **Report actual outcomes:** Share the returned status, exact `runId`, and counts/evidence. A zero exit code is not a passing eval; partial telemetry, grader errors, and cancelled runs remain incomplete. Use Review when asked to explain results.
+
+## Limits
+
+- Do await Evals calls sequentially (never issue Evals calls in parallel except exposed status and owned cancellation); `stop_eval` cancels owned runs/preparation, not a Review/authoring picker.
+- Do refuse required unsupported hard spend, tool-access, or isolation constraints (total spend and internal model requests are not hard-capped; the disposable workspace is not an OS/network sandbox).
+- Do not bypass a bound, denied, partial, or cleanup-uncertain host run with another executor, execute an incomplete partially saved authoring bundle, or treat `vally oracle`, `grade`, or setup scripts as running the eval.
