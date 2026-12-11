@@ -1,0 +1,333 @@
+{
+  "profile": "minified",
+  "version": "0.31.85",
+  "architectures": [
+    "x64",
+    "arm64"
+  ],
+  "vscodeCanvasEntry": "com.github.copilot/extensions/copilot-evals/workbench.mjs",
+  "canvasIcon": "com.github.copilot/extensions/copilot-evals/icon.png",
+  "files": [
+    {
+      "path": "automations/eval-health-review.automation.md",
+      "bytes": 529,
+      "sha256": "72a442162297ef3b8353035574380431caf9ebbc36fbcc8ef1f01091272a7ed9"
+    },
+    {
+      "path": "automations/eval-skill-compare.automation.md",
+      "bytes": 399,
+      "sha256": "a269b23dff75a3fb2f66a9374f26b4db29d983b6d05aa0d3e3cbc998bbce30c4"
+    },
+    {
+      "path": "automations/eval-smoke-run.automation.md",
+      "bytes": 359,
+      "sha256": "5c03186162c3578d0a0a385053c4745e5a9c1eae95a3cf4c87edbfa1ee3449f0"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/copilot-extension.json",
+      "bytes": 46,
+      "sha256": "bae8cf3bbbf0e02fdfbc1f1535ca5e29396fcc21e3c51e7baf2a55034d833f2e"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/extension.mjs",
+      "bytes": 141125,
+      "sha256": "2eccecf51fc48a8051221091eb3ac85ec892bedc0d2249fa46a9404365f785a1"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/icon.png",
+      "bytes": 15024,
+      "sha256": "de890faa93c0102be1ed1fd3e69280c9618b991cd48a04b90049e13d3bf6ed39"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/web/app.mjs",
+      "bytes": 521839,
+      "sha256": "c373e1234de881822a746805b590e5616de54262c50ed73393aefc4d3083c903"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/web/copilot-evals.svg",
+      "bytes": 2770,
+      "sha256": "d4f2eed34d1a0708b7b90680adaa5782eb6b75e4bcc99a9744c613f6129d6a8e"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/web/index.html",
+      "bytes": 421,
+      "sha256": "bb8e97ddb5b865d586938bcf14e50b16e2eeeecc498e6d31e11bf74e6acd6278"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/web/style.css",
+      "bytes": 158887,
+      "sha256": "c4b6277bce43c031cc93fcb37c66c3c14670e2f59c77f1d3d1b5b770111f438b"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/workbench.mjs",
+      "bytes": 2341324,
+      "sha256": "9e424fb303e3ccd631387e4424716dd871f1ba2ddeced434d244456331bf4149"
+    },
+    {
+      "path": "dist/mcp/server.mjs",
+      "bytes": 683559,
+      "sha256": "5449091533225e489b957751e574e5e7a04dca2d5777b0fdea03543454627506"
+    },
+    {
+      "path": "guidance/authoring/agents.md",
+      "bytes": 1775,
+      "sha256": "a993ad9d8cb84e45407187eae5bfa15e907fb82fbf195c93d66da6f8b72e8e7e"
+    },
+    {
+      "path": "guidance/authoring/hosts/vscode.md",
+      "bytes": 20872,
+      "sha256": "6ba5b03aae4152c76aa69de6848f1c94a2d62786157d1680f7b5d9bc6c8efa68"
+    },
+    {
+      "path": "guidance/authoring/instructions-and-prompts.md",
+      "bytes": 1493,
+      "sha256": "a0741b12c2f88b6ce9c5afa9461f232e66443da648b6ffb1a4ed61e30fb669ec"
+    },
+    {
+      "path": "guidance/authoring/method.md",
+      "bytes": 17554,
+      "sha256": "f5c89e4b504775b8cbcf4edfc33a293394f1e0eced9fdf35f6e9760ee59a591a"
+    },
+    {
+      "path": "guidance/authoring/skills.md",
+      "bytes": 6487,
+      "sha256": "00502d0b345ae0a6518ecfc1bdc4e14a4ec6e1caaeb59add90688189876c1a36"
+    },
+    {
+      "path": "guidance/authoring/tools-and-mcp.md",
+      "bytes": 8546,
+      "sha256": "5b3c07f9f8ea9a74806e8e0f2f896de2c2adfdbd5f5b7f7d24687678319448c2"
+    },
+    {
+      "path": "guidance/authoring/vally.md",
+      "bytes": 14430,
+      "sha256": "cbd4a12e649f07660599dc635f8ef53420f7885f719875a7b0e4b9432314c7c1"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 15519,
+      "sha256": "f79d1beaf5eae5bf7da1395f0e3f1839194829ce2a57a5cda26b0117dceb1ed2"
+    },
+    {
+      "path": "native/deviceid/arm64/windows.node",
+      "bytes": 30208,
+      "sha256": "981f06c6bc2680bcc1346e3108661082506e7b5ea73445079bcf68ced4e63e69"
+    },
+    {
+      "path": "native/deviceid/x64/windows.node",
+      "bytes": 33280,
+      "sha256": "c0b108d8387d3c829f34a12101aa93ea8c706d8e8e9930ebbd203d035f78bdbf"
+    },
+    {
+      "path": "native/owned-process/arm64/owned-process.exe",
+      "bytes": 21504,
+      "sha256": "81eede8ec016c947cf119e8947c5490094ce2cd98540b96650a9a10af7cfeb30"
+    },
+    {
+      "path": "native/owned-process/x64/owned-process.exe",
+      "bytes": 24064,
+      "sha256": "a052496b75d5ecb1ef917462c7e6ba6d813fbb1007b8a4788e3fd960ba6ebb97"
+    },
+    {
+      "path": "plugin.json",
+      "bytes": 629,
+      "sha256": "bbb5db7e46dcbc4c4d8d6b18c4ed4429e659ff3f826afd5514aa628ca2cec00d"
+    },
+    {
+      "path": "skills/compare/references/workflows.md",
+      "bytes": 4213,
+      "sha256": "97db7a2ae67a91995844a86c4a0a72978c9cdab3393ba2f82d5a3d7d5b67aee6"
+    },
+    {
+      "path": "skills/compare/SKILL.md",
+      "bytes": 2672,
+      "sha256": "0fabfbb391ae978aee917b9b2f5f1e0d00444ef45e077152f47fcfd51918fe5a"
+    },
+    {
+      "path": "skills/create/references/authoring-details.md",
+      "bytes": 6735,
+      "sha256": "a860f0394a688272f1b26eccdce394022048e61ffebbf88debdda0f1d9ca9851"
+    },
+    {
+      "path": "skills/create/SKILL.md",
+      "bytes": 3780,
+      "sha256": "787cfad518496e15878c6569137dc9be921a5bdeee42e0556cff7ff4a5959018"
+    },
+    {
+      "path": "skills/improve/references/asset-hillclimb.md",
+      "bytes": 8823,
+      "sha256": "9da1f3c1c9ba34de45ae740d6a43de1b2c9ff87f7fcbb997644d04615d9abd4e"
+    },
+    {
+      "path": "skills/improve/SKILL.md",
+      "bytes": 3730,
+      "sha256": "3abf4dd4ac7c782718a5a0d7030da54feb844f586f441fcec52f8a0132151107"
+    },
+    {
+      "path": "skills/review/references/evidence-review.md",
+      "bytes": 5287,
+      "sha256": "b5645bc31ff478f6d30450a021201a53f9f855de9b8bfeb7e294399bca9c334f"
+    },
+    {
+      "path": "skills/review/references/host-operations.md",
+      "bytes": 6293,
+      "sha256": "9459b29014eb8544a19efc85702f208846a844737c9b0e8520ffc3a185cfc08e"
+    },
+    {
+      "path": "skills/review/SKILL.md",
+      "bytes": 3483,
+      "sha256": "62d4e50a897420c97ac1e833cc6bc182464a647a0f7048351f7c14ec982e9081"
+    },
+    {
+      "path": "skills/run/references/installed-cli.md",
+      "bytes": 9137,
+      "sha256": "13c1131ee6f3ff4eb8c44c2384a60299eedd6e71776fe3d1801165959accb229"
+    },
+    {
+      "path": "skills/run/SKILL.md",
+      "bytes": 3612,
+      "sha256": "2967fead090379f8dffd2ce801a79c3d4b832544fe86d7096068f6b1aba44a82"
+    },
+    {
+      "path": "skills/setup/references/ci-and-starter-pins.md",
+      "bytes": 6454,
+      "sha256": "0afe90fd0cc8e5a6a638da224cab86957c76e89aae34e2f3c63a3eecb02fe732"
+    },
+    {
+      "path": "skills/setup/SKILL.md",
+      "bytes": 3289,
+      "sha256": "00d9642772b6e96877c0bcbf448d50a3c65ffeeac56141e623e21892dc73c54a"
+    },
+    {
+      "path": "TELEMETRY.md",
+      "bytes": 19836,
+      "sha256": "1a1f8dcb1264dc0047f0fd1fc0dfff69b61fd03ff3db3b4b6c62fe4ee0c0bfde"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 171594,
+      "sha256": "a9858d86a4673d8fefb5cfefdea06cdafc98f84d99854f4bc97d015d1ceca3ff"
+    }
+  ],
+  "instructions": [
+    {
+      "path": "automations/eval-health-review.automation.md",
+      "sha256": "72a442162297ef3b8353035574380431caf9ebbc36fbcc8ef1f01091272a7ed9"
+    },
+    {
+      "path": "automations/eval-skill-compare.automation.md",
+      "sha256": "a269b23dff75a3fb2f66a9374f26b4db29d983b6d05aa0d3e3cbc998bbce30c4"
+    },
+    {
+      "path": "automations/eval-smoke-run.automation.md",
+      "sha256": "5c03186162c3578d0a0a385053c4745e5a9c1eae95a3cf4c87edbfa1ee3449f0"
+    },
+    {
+      "path": "guidance/authoring/agents.md",
+      "sha256": "a993ad9d8cb84e45407187eae5bfa15e907fb82fbf195c93d66da6f8b72e8e7e"
+    },
+    {
+      "path": "guidance/authoring/hosts/vscode.md",
+      "sha256": "6ba5b03aae4152c76aa69de6848f1c94a2d62786157d1680f7b5d9bc6c8efa68"
+    },
+    {
+      "path": "guidance/authoring/instructions-and-prompts.md",
+      "sha256": "a0741b12c2f88b6ce9c5afa9461f232e66443da648b6ffb1a4ed61e30fb669ec"
+    },
+    {
+      "path": "guidance/authoring/method.md",
+      "sha256": "f5c89e4b504775b8cbcf4edfc33a293394f1e0eced9fdf35f6e9760ee59a591a"
+    },
+    {
+      "path": "guidance/authoring/skills.md",
+      "sha256": "00502d0b345ae0a6518ecfc1bdc4e14a4ec6e1caaeb59add90688189876c1a36"
+    },
+    {
+      "path": "guidance/authoring/tools-and-mcp.md",
+      "sha256": "5b3c07f9f8ea9a74806e8e0f2f896de2c2adfdbd5f5b7f7d24687678319448c2"
+    },
+    {
+      "path": "guidance/authoring/vally.md",
+      "sha256": "cbd4a12e649f07660599dc635f8ef53420f7885f719875a7b0e4b9432314c7c1"
+    },
+    {
+      "path": "skills/compare/references/workflows.md",
+      "sha256": "97db7a2ae67a91995844a86c4a0a72978c9cdab3393ba2f82d5a3d7d5b67aee6"
+    },
+    {
+      "path": "skills/compare/SKILL.md",
+      "sha256": "0fabfbb391ae978aee917b9b2f5f1e0d00444ef45e077152f47fcfd51918fe5a"
+    },
+    {
+      "path": "skills/create/references/authoring-details.md",
+      "sha256": "a860f0394a688272f1b26eccdce394022048e61ffebbf88debdda0f1d9ca9851"
+    },
+    {
+      "path": "skills/create/SKILL.md",
+      "sha256": "787cfad518496e15878c6569137dc9be921a5bdeee42e0556cff7ff4a5959018"
+    },
+    {
+      "path": "skills/improve/references/asset-hillclimb.md",
+      "sha256": "9da1f3c1c9ba34de45ae740d6a43de1b2c9ff87f7fcbb997644d04615d9abd4e"
+    },
+    {
+      "path": "skills/improve/SKILL.md",
+      "sha256": "3abf4dd4ac7c782718a5a0d7030da54feb844f586f441fcec52f8a0132151107"
+    },
+    {
+      "path": "skills/review/references/evidence-review.md",
+      "sha256": "b5645bc31ff478f6d30450a021201a53f9f855de9b8bfeb7e294399bca9c334f"
+    },
+    {
+      "path": "skills/review/references/host-operations.md",
+      "sha256": "9459b29014eb8544a19efc85702f208846a844737c9b0e8520ffc3a185cfc08e"
+    },
+    {
+      "path": "skills/review/SKILL.md",
+      "sha256": "62d4e50a897420c97ac1e833cc6bc182464a647a0f7048351f7c14ec982e9081"
+    },
+    {
+      "path": "skills/run/references/installed-cli.md",
+      "sha256": "13c1131ee6f3ff4eb8c44c2384a60299eedd6e71776fe3d1801165959accb229"
+    },
+    {
+      "path": "skills/run/SKILL.md",
+      "sha256": "2967fead090379f8dffd2ce801a79c3d4b832544fe86d7096068f6b1aba44a82"
+    },
+    {
+      "path": "skills/setup/references/ci-and-starter-pins.md",
+      "sha256": "0afe90fd0cc8e5a6a638da224cab86957c76e89aae34e2f3c63a3eecb02fe732"
+    },
+    {
+      "path": "skills/setup/SKILL.md",
+      "sha256": "00d9642772b6e96877c0bcbf448d50a3c65ffeeac56141e623e21892dc73c54a"
+    }
+  ],
+  "telemetry": {
+    "schemaVersion": 1,
+    "vscode": {
+      "enabled": true,
+      "transport": "1ds",
+      "configurationSha256": "4c5a8dd20b301257006018f6da20ae57d691f298a87a88652ef01b6cd222c3a1"
+    },
+    "plugin": {
+      "enabled": true,
+      "transport": "applicationinsights",
+      "configurationSha256": "5299dfda819b1ae7312cdc93b78bdae5fae9528e8a091b780194912138ac5aca"
+    }
+  },
+  "bundles": [
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/workbench.mjs",
+      "sha256": "9e424fb303e3ccd631387e4424716dd871f1ba2ddeced434d244456331bf4149"
+    },
+    {
+      "path": "com.github.copilot/extensions/copilot-evals/extension.mjs",
+      "sha256": "2eccecf51fc48a8051221091eb3ac85ec892bedc0d2249fa46a9404365f785a1"
+    },
+    {
+      "path": "dist/mcp/server.mjs",
+      "sha256": "5449091533225e489b957751e574e5e7a04dca2d5777b0fdea03543454627506"
+    }
+  ]
+}
