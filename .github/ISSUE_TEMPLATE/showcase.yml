@@ -1,0 +1,62 @@
+name: Share your skill and eval
+description: Show us a skill you built and the eval you used to test it. We may feature it in a future GitHub blog post.
+title: "[Showcase]: "
+labels: ["showcase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing what you built with GitHub Copilot Evals!
+
+        Everything you post here is public. Only share content you have permission to publish, and remove secrets, private data and customer information before you submit.
+
+  - type: input
+    id: repo
+    attributes:
+      label: Public repository
+      description: Link to the public repository with your skill and the evals that test it.
+      placeholder: https://github.com/your-name/your-skill-repo
+    validations:
+      required: true
+
+  - type: textarea
+    id: skill
+    attributes:
+      label: What does your skill do?
+      description: The task it handles and why it's useful to you.
+    validations:
+      required: true
+
+  - type: textarea
+    id: eval
+    attributes:
+      label: What does your eval check?
+      description: What a good result looks like and the main things your checks look for.
+    validations:
+      required: true
+
+  - type: textarea
+    id: learned
+    attributes:
+      label: What did you learn?
+      description: What the eval helped you improve, anything that surprised you and anything that still fails. If you compared models, share what you found.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Featuring your work
+      options:
+        - label: I have permission to share this content publicly.
+          required: true
+        - label: GitHub can feature this skill and eval in a blog post and contact me through this issue.
+          required: false
+
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?
+      description: Optional. Your name or handle as you'd like it to appear.
+    validations:
+      required: false
